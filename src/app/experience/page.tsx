@@ -12,6 +12,17 @@ type Experience = {
 
 const roles: Experience[] = [
   {
+    title: "Professional Short-Form Video Editor",
+    organization: "Rubaiyaat",
+    employmentType: "Professional / Freelance",
+    date: "September 2026 – Present",
+    paragraphs: [
+      "Edited and produced short-form video content for digital platforms, emphasizing visual storytelling, pacing, audience engagement, and polished post-production.",
+      "Transformed raw footage into cohesive, platform-ready content through footage selection, sequencing, transitions, and precise editing.",
+      "Applied attention to visual consistency, composition, timing, and creative direction to deliver professional content aligned with brand identity.",
+    ],
+  },
+  {
     title: "Technology Assistant Instructor",
     organization: "Black Rocket Productions",
     employmentType: "Internship",
@@ -33,6 +44,25 @@ const roles: Experience[] = [
     paragraphs: [
       "Served as Scrum Lead and led a 10-week Agile development cycle to build an automated PDF parsing system that extracts structured fabrication data from engineering drawings, reducing manual entry errors and processing time.",
       "Applied Agile development practices to deliver a production-ready solution that streamlined engineering workflows and reduced manual processing time.",
+    ],
+  },
+  {
+    title: "Cyber Security Researcher",
+    organization: "Rowan University / ACSUS Lab",
+    date: "July 2025 – December 2026",
+    paragraphs: [
+      "Co-authored a Systematization of Knowledge paper analyzing 47 publications and 12 decentralized identity systems.",
+      "Evaluated security, usability, and adoption challenges; researched decentralized authentication, blockchain-based identity architectures, and privacy-preserving credentials.",
+      "Collaborated with faculty and graduate researchers on a structured taxonomy of challenges and research directions.",
+    ],
+  },
+  {
+    title: "Technology Specialist",
+    organization: "Rowan University · Computer Science Department",
+    date: "January 2025 – December 2026",
+    paragraphs: [
+      "Diagnosed and resolved hardware and software issues across Linux and Windows systems.",
+      "Supported 3D printers, scanners, and Raspberry Pi environments; conducted root-cause analysis of recurring failures and maintained hardware and operating system environments.",
     ],
   },
   {
