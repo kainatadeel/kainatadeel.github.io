@@ -12,15 +12,6 @@ type Experience = {
 
 const roles: Experience[] = [
   {
-    title: "Creative Content Editor",
-    organization: "Rubai’yaat",
-    date: "September 2026 – Present",
-    paragraphs: [
-      "Edited client-facing video using DaVinci Resolve and CapCut, including color grading, LUTs, stabilization, transitions, and audio editing.",
-      "Translated briefs and visual references into short-form video, graphics, and promotional assets; researched industry and competitor trends.",
-    ],
-  },
-  {
     title: "Technology Assistant Instructor",
     organization: "Black Rocket Productions",
     employmentType: "Internship",
@@ -42,34 +33,6 @@ const roles: Experience[] = [
     paragraphs: [
       "Served as Scrum Lead and led a 10-week Agile development cycle to build an automated PDF parsing system that extracts structured fabrication data from engineering drawings, reducing manual entry errors and processing time.",
       "Applied Agile development practices to deliver a production-ready solution that streamlined engineering workflows and reduced manual processing time.",
-    ],
-  },
-  {
-    title: "Student Researcher",
-    organization: "Advanced Cyber Systems and Usable Security Lab · Rowan University",
-    date: "July 2025 – December 2026",
-    paragraphs: [
-      "Co-authored a Systematization of Knowledge paper analyzing 47 publications and 12 decentralized identity systems.",
-      "Evaluated security, usability, and adoption challenges; researched decentralized authentication, blockchain-based identity architectures, and privacy-preserving credentials.",
-      "Collaborated with faculty and graduate researchers on a structured taxonomy of challenges and research directions.",
-    ],
-  },
-  {
-    title: "Technology Specialist",
-    organization: "Rowan University · Computer Science Department",
-    date: "January 2025 – December 2026",
-    paragraphs: [
-      "Diagnosed and resolved hardware and software issues across Linux and Windows systems.",
-      "Supported 3D printers, scanners, and Raspberry Pi environments; conducted root-cause analysis of recurring failures and maintained hardware and operating system environments.",
-    ],
-  },
-  {
-    title: "Content Creator, Video Editor & Digital Marketing Specialist",
-    organization: "Independent",
-    date: "2023 – Present",
-    paragraphs: [
-      "Conceptualized, filmed, and edited short-form content from ideation through delivery, including sponsored campaigns and brand partnerships.",
-      "Developed social media strategies, researched platform trends and competitors, translated brand briefs into multimedia content, and managed communications, campaign deliverables, revisions, deadlines, and publishing schedules.",
     ],
   },
   {
