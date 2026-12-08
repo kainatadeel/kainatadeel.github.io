@@ -146,3 +146,14 @@ body{background:var(--ivory);color:var(--charcoal)}.site-header,.home-hero,.over
 .paper-authors,.paper-venue{font-family:var(--sans);font-style:normal;font-weight:400}
 @media(max-width:650px){.project-entry h2{font-size:clamp(31px,8vw,36px)}}
 @media(max-width:650px){.home-hero .portrait-frame{margin-left:auto;margin-right:auto}}
+
+/* Experience entries keep their editorial dividers while grouping all role facts below the title. */
+.role-entry{display:block}
+.role-entry h2{margin-bottom:8px}
+.role-org{display:flex;flex-wrap:wrap;gap:4px 10px;margin:0 0 5px;line-height:1.7}
+.role-org span:not(:last-child)::after{content:"·";padding-left:10px;color:#8b655b}
+.role-entry div>p.role-date{max-width:none;margin:0 0 16px;color:#725e54;font:10px/1.6 var(--sans);letter-spacing:.08em;text-transform:none;overflow-wrap:anywhere}
+.role-entry div>p.editorial-copy{margin:0 0 12px;max-width:760px;line-height:1.8;overflow-wrap:anywhere}
+.role-entry div>p.editorial-copy:last-child{margin-bottom:0}
+@media(max-width:850px){.role-entry{padding:31px 0}}
+@media(max-width:650px){.role-entry{padding:26px 0}.role-entry h2{font-size:27px}.role-org{gap:3px 8px}.role-entry div>p.role-date{margin-bottom:14px}.role-entry div>p.editorial-copy{font-size:14px;line-height:1.75}}
