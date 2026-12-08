@@ -16,7 +16,7 @@ export default function CreativePage() {
   return <main id="top" className="inner-page creative-page"><PageHeading title="A workspace for visual storytelling." intro="Editing, photography, and video production each ask for a different way of seeing. Choose a workspace to explore that part of my practice." />
     <section className="creative-intro"><p className="editorial-copy">My experience includes independent content creation and editing, sponsored campaigns and brand partnerships, and client-facing editing for Rubai’yaat.</p></section>
     <div className="laptop-stage" aria-label="Creative desktop workspace">
-      <div className="laptop-screen"><div className="desktop-topbar">CREATIVE WORKSPACE / SELECT A COLLECTION</div><div className="desktop-folders">{spaces.map((space) => <Link className="desktop-folder" key={space.href} href={space.href}><FolderIcon symbol={space.symbol}/><span className="folder-copy"><strong>{space.label}</strong><small>{space.caption}</small></span><span className="folder-arrow" aria-hidden="true">↗</span></Link>)}</div><div className="desktop-dock"><SignatureLogo className="desktop-signature"/></div></div><div className="laptop-base"><span/></div>
+      <div className="laptop-screen"><div className="desktop-topbar">CREATIVE WORKSPACE / SELECT A COLLECTION</div><div className="desktop-folders">{spaces.map((space) => <Link className="desktop-folder" key={space.href} href={space.href}><FolderIcon symbol={space.symbol}/><span className="folder-copy"><strong>{space.label}</strong><small>{space.caption}</small></span></Link>)}</div><div className="desktop-dock"><SignatureLogo className="desktop-signature"/></div></div><div className="laptop-base"><span/></div>
     </div>
     <PageFooter /></main>;
 }
